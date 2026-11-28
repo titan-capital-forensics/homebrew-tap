@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
       - name: Verify Ruby Formula Syntax & Unit Tests
@@ -25,26 +25,27 @@ jobs:
           ruby -c Formula/titan-statutory-cli.rb
           python3 -m unittest discover -s tests -v
       - name: FSFE REUSE 3.3 Compliance
-        uses: fsfe/reuse-action@f3e609188a12437e4a761775933722b77d24d936
+        uses: fsfe/reuse-action@bb774aa972c2a89ff34781233d275075cbddf542 # v5
 
   scorecard:
     runs-on: ubuntu-latest
     permissions:
       security-events: write
       id-token: write
+      attestations: write
       contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
           persist-credentials: false
       - name: Run OpenSSF Scorecard
-        uses: ossf/scorecard-action@62b2cac7ed819191585aa34e577041559922014c
+        uses: ossf/scorecard-action@f49aabe0b5af0936a0987cfb85d86b75731b0186 # v2.4.1
         with:
           results_file: results.sarif
           results_format: sarif
           publish_results: true
       - name: Generate SLSA Build Provenance Attestation
-        uses: actions/attest-build-provenance@c074443f1aee8d4aeeae555aebba3282517141b2
+        uses: actions/attest-build-provenance@e8998f949152b193b063cb0ec769d69d929409be # v2
         with:
           subject-path: SHA256SUMS.txt
