@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this Homebrew tap or its formulas in compliance automation, please cite it as below."
+title: "TITAN Capital Forensics LLC Official Homebrew Tap"
+version: "1.0.0"
+date-released: "2026-11-28"
+license: "Apache-2.0"
+repository-code: "https://github.com/titan-capital-forensics/homebrew-tap"
+url: "https://titancapitalforensics.com"
+authors:
+  - name: "TITAN Capital Forensics LLC"
+    email: "audit@titancapitalforensics.com"
+    city: "Albuquerque"
+    region: "NM"
+    country: "US"

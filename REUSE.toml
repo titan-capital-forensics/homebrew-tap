@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "titan-homebrew-tap"
+SPDX-PackageSupplier = "TITAN Capital Forensics LLC <audit@titancapitalforensics.com>"
+SPDX-PackageDownloadLocation = "https://github.com/titan-capital-forensics/homebrew-tap"
+
+[[annotations]]
+path = ["**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TITAN Capital Forensics LLC"
+SPDX-License-Identifier = "Apache-2.0"

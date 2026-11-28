@@ -1,0 +1,47 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:7c42f8b0-8c55-4f31-9e12-55a2b7c3d401",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-28T18:20:00Z",
+    "component": {
+      "type": "application",
+      "name": "titan-homebrew-tap",
+      "version": "1.0.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "@titan-capital-forensics/statutory-cli",
+      "version": "0.2.1",
+      "purl": "pkg:npm/%40titan-capital-forensics/statutory-cli@0.2.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ac63b74d0d77e85cda7633a70963cfa3ac9c13057ada3be514e4ef76b04f0861"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "scitt-time-anchor",
+      "version": "2.0.0",
+      "purl": "pkg:pypi/scitt-time-anchor@2.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6aa5f2bb86e091b1a9b2f69b7646812e7641cca292e84154a59acb02a2b45676"
+        }
+      ]
+    }
+  ]
+}

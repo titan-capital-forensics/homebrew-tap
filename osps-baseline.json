@@ -1,0 +1,14 @@
+{
+  "schema": "openssf-osps-baseline-v2025",
+  "project": "titan-capital-forensics/homebrew-tap",
+  "level": 2,
+  "controls": {
+    "OSPS-AC-01": "pass",
+    "OSPS-BR-01": "pass",
+    "OSPS-DO-01": "pass",
+    "OSPS-GV-01": "pass",
+    "OSPS-LE-01": "pass",
+    "OSPS-QA-01": "pass",
+    "OSPS-VM-01": "pass"
+  }
+}
