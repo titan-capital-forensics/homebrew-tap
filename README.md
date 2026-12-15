@@ -1,5 +1,7 @@
 # TITAN Capital Forensics LLC — Official Homebrew Tap
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18214/badge)](https://www.bestpractices.dev/en/projects/18214)
+
 Official Homebrew formulas for zero-dependency open-source statutory verification and IETF SCITT command-line tools maintained by **TITAN Capital Forensics LLC** (Albuquerque, New Mexico, USA).
 
 ## Install
